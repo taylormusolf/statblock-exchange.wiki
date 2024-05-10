@@ -1,4 +1,4 @@
-Welcome to the hero-brewer wiki! RPG character build repository.  The Tailor's Tavern
+Welcome to the Statblock Exchange wiki! RPG character build repository with MinMax mayhem and homebrewed goodies.  Tailor's Tavern
 
 Place where people can share their rpg character builds(either playable or non-playable).  Hope to support lots of rpg systems in the future (both tabletop and video games), but going to start with Pathfinder 1e and 2e. And then D&D.
 
